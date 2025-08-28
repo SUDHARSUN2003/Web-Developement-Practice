@@ -1,0 +1,76 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: aliceblue;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+#container{
+    border: 1px solid rgb(185, 181, 181);
+    width: 1300px;
+    height: 2100px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgb(0,0,0,0.6);
+}
+
+.profile{
+    width: 1300px;
+    height: 1000px;
+    border-radius: 50px;
+}
+
+h1{
+    font-size: 100px;
+    text-align: left;
+    margin-top: 60px;
+    margin-left: 200px;
+    color: rgb(20, 20, 105);
+}
+
+.course{
+    font-size: 70px;
+    margin-top: 60px;
+    margin-left: 200px;
+    color: rgb(248, 113, 34);
+}
+
+#barline{
+    border: 1px solid blue;
+    height: 1000px;
+    width: 30px;
+    position: absolute;
+    background-color: blue;
+    margin-top: 50px;
+    margin-left: 80px;
+}
+
+.bar{
+     margin-left: 200px;
+     margin-top: 50px;
+     width: 800px;
+}
+
+.barinfo{
+    font-size: 50px;
+    margin-left: 400px;
+}
+
+#princ{
+    font-size: 50px;
+    margin-left: 200px;
+    margin-top: 40px;
+    color: blue;
+}
+
+#ksr{
+    height: 300px;
+    margin-left: 330px;
+    position: absolute;
+}
+
+#signature{
+    margin-left: 130px;
+    margin-top: 70px;
+}
